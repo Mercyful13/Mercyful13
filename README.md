@@ -15,7 +15,7 @@ With a background in business ownership and management, I have developed practic
 
 I’m currently building my technical expertise through hands-on projects, practical exercises, and continuous learning in data analytics.
 
-## 👩‍💻 About Me
+##  About Me
 
  📊 Aspiring Data Analyst passionate about data-driven decision-making.
  💼 Business owner with practical experience in business operations and performance monitoring.
