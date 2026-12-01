@@ -1,9 +1,6 @@
-## Hi there 👋
-
-
 ## I’m Daminabo Chioma Mercy.
 
-## Aspiring Data Analyst | Business Intelligence | Data Enthusiast
+## Data Analyst | Business Intelligence | Data Enthusiast
 
 ### Welcome to my GitHub profile!
 
@@ -17,16 +14,16 @@ I’m currently building my technical expertise through hands-on projects, pract
 
 ##  About Me
 
- 📊 Aspiring Data Analyst passionate about data-driven decision-making.
- 💼 Business owner with practical experience in business operations and performance monitoring.
- 🔍 Interested in data exploration, cleaning, analysis, and visualization.
- 📈 Focused on transforming complex datasets into clear, actionable insights.
- 🌱 Continuously improving my skills through real-world projects and practical learning.
- 🎯 Working towards becoming a skilled Data Analyst and contributing to data-driven organizations.
- 🤝 Open to internships, entry-level opportunities, collaborations, and remote opportunities.
+  Data Analyst passionate about data-driven decision-making.
+  Business owner with practical experience in business operations and performance monitoring.
+  Interested in data exploration, cleaning, analysis, and visualization.
+  Focused on transforming complex datasets into clear, actionable insights.
+  Continuously improving my skills through real-world projects and practical learning.
+  Working towards becoming a skilled Data Analyst and contributing to data-driven organizations.
+  Open to internships, entry-level opportunities, collaborations, and remote opportunities.
 
 
-## 🛠️ Technical Skills & Tools
+##  Technical Skills & Tools
 
 Data Analysis & Visualization
 
@@ -67,7 +64,7 @@ Some areas I work on include:
 
 ## Explore my repositories to see my projects, analytical processes, and progress.
 
-🎓 Education & Professional Development
+ Education & Professional Development
 
 Data Analytics Training
 Tech Studio Academy 
@@ -91,7 +88,7 @@ I am particularly interested in opportunities where I can:
 5. Continue developing my technical and analytical expertise.
 
 
-## 🤝 LET'S CONNECT
+##  LET'S CONNECT
 
 I’m always interested in connecting with fellow data professionals, recruiters, mentors, and organizations passionate about data and technology.
 
