@@ -1,6 +1,6 @@
 ## I’m Daminabo Chioma Mercy.
 
-## Data Analyst | Business Intelligence | Data Enthusiast
+## Data Analyst | Business Intelligence Analyst | Data Enthusiast
 
 ### Welcome to my GitHub profile!
 
