@@ -97,7 +97,7 @@ I’m always interested in connecting with fellow data professionals, recruiters
 
 Thank you for visiting my GitHub profile. Feel free to explore my repositories and follow my journey as I continue growing in the field of Data Analytics.
 
-Turning data into insights, and insights into better decisions. 🚀
+Turning data into insights, and insights into better decisions. 
 Here are some ideas to get you started:
 
 www.linkedin.com/in/daminabo-mercy-889564297
